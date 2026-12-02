@@ -19,9 +19,8 @@ validated by OpenSCAP, and infrastructure defined in code so an assessor can rea
 The RHEL host manages the Windows host over WinRM, so one control node covers
 both platforms.
 
-**AWS** — us-east-1, commercial partition. GovCloud requires a U.S. entity to
-open an account, so the approach was to build the equivalent posture in
-commercial AWS and understand where the two partitions differ.
+**AWS** — us-east-1, commercial partition. The approach was to build an aws-az-gov equivalent 
+posture in commercial AWS and understand where the two partitions differ.
 
 ## Layout
 
