@@ -3,10 +3,9 @@
 DISA STIG hardening and compliance automation for a hybrid Windows/Linux
 environment, extended into AWS with Packer, Terraform, and scoped IAM.
 
-The target is the configuration defense contractors actually run: RHEL hosts
-joined to an Active Directory domain, hardened to the DISA STIG, compliance
-validated by OpenSCAP, and infrastructure defined in code so an assessor can
-read it.
+The target is a configuration that's as DoD-compliant as possible for a home lab: 
+RHEL hosts joined to an Active Directory domain, hardened to the DISA STIG, compliance
+validated by OpenSCAP, and infrastructure defined in code so an assessor can read it.
 
 ## Environment
 
